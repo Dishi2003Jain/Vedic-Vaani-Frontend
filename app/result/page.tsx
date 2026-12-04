@@ -97,7 +97,7 @@ export default function ResultPage() {
               <span className="rounded-full bg-emerald-100 px-3 py-1 text-xs font-bold uppercase tracking-wider text-emerald-900">Free</span>
             </div>
             <p className="mt-2 text-sm text-stone-600">A short, plain-language PDF: the score, each koota in a line or two, the doshas, strengths and what to watch.</p>
-            <Report label="Write my summary report" docTitle={`Vedic Vaani - ${brideName} & ${groomName}`} summary={<PrintSummary brideName={brideName} groomName={groomName} match={match} />} stream={(lang, onText, signal) => streamMatchReport(bride, groom, lang, onText, signal)} />
+            <Report label="Write my summary report" docTitle={`Vedamjyoti - ${brideName} & ${groomName}`} summary={<PrintSummary brideName={brideName} groomName={groomName} match={match} />} stream={(lang, onText, signal) => streamMatchReport(bride, groom, lang, onText, signal)} />
           </div>
           // Paid Detailed Report (Rs 199): switched off for now. Re-enable together with the import above.
           <DetailedReport bride={bride} groom={groom} brideName={brideName} groomName={groomName} match={match} />

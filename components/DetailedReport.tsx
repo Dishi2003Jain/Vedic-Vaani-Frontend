@@ -57,7 +57,7 @@ export default function DetailedReport({ bride, groom, brideName, groomName, mat
         order_id: order.order_id,
         amount: order.amount,
         currency: order.currency,
-        name: "Vedic Vaani",
+        name: "Vedamjyoti",
         description: `Detailed report: ${brideName} & ${groomName}`,
         theme: { color: "#8a1c33" },
         handler: async (resp: any) => {
@@ -102,8 +102,8 @@ export default function DetailedReport({ bride, groom, brideName, groomName, mat
           <Report
             label="Write my detailed report"
             expectedWords={1800}
-            docTitle={`Vedic Vaani Detailed Report - ${brideName} & ${groomName}`}
-            summary={<PrintSummary brideName={brideName} groomName={groomName} match={match} kicker="Vedic Vaani · Detailed Gun Milan report" />}
+            docTitle={`Vedamjyoti Detailed Report - ${brideName} & ${groomName}`}
+            summary={<PrintSummary brideName={brideName} groomName={groomName} match={match} kicker="Vedamjyoti · Detailed Gun Milan report" />}
             stream={(lang, onText, signal) => streamDetailedReport(bride, groom, lang, token, onText, signal)}
           />
         </div>

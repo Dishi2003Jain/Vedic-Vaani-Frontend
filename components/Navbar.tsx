@@ -44,7 +44,7 @@ export default function Navbar() {
         <Link href="/" className="flex items-center gap-2.5 rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-maroon-500">
           <Lotus className="w-10" />
           <span>
-            <span className="block font-serif text-2xl font-bold leading-none text-maroon-800">Vedic Vaani</span>
+            <span className="block font-serif text-2xl font-bold leading-none text-maroon-800">Vedamjyoti</span>
             <span className="mt-0.5 hidden text-[11px] tracking-wide text-stone-500 sm:block">Match · Understand · Harmony</span>
           </span>
         </Link>

@@ -13,7 +13,7 @@ export default function Report({
   label,
   stream,
   summary,
-  docTitle = "Vedic Vaani report",
+  docTitle = "Vedamjyoti report",
   expectedWords = DEFAULT_EXPECTED_WORDS,
 }: {
   label: string;

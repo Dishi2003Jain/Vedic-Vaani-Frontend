@@ -280,7 +280,7 @@ export function Together({ brideName, groomName, bride, groom, match, today }: {
 }
 
 // Shown only at the top of the downloaded PDF.
-export function PrintSummary({ brideName, groomName, match, kicker = "Vedic Vaani · Gun Milan report" }: { brideName: string; groomName: string; match: any; kicker?: string }) {
+export function PrintSummary({ brideName, groomName, match, kicker = "Vedamjyoti · Gun Milan report" }: { brideName: string; groomName: string; match: any; kicker?: string }) {
   const doshas = [match.doshas.nadi_dosha && "Nadi", match.doshas.bhakoot_dosha && "Bhakoot", match.doshas.gana_dosha && "Gana"].filter(Boolean) as string[];
   return (
     <div>
